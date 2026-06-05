@@ -15,6 +15,14 @@ public class BookController {
     public BookController(BookService bookService) {
         this.bookService = bookService;
     }
+    @GetMapping("registeruser")
+    public String registerUser(){
+        return "registeruser";
+    }
+        @GetMapping("/register")
+        public String registerPage(){
+        return "register";
+        }
     //Hamma kitoblarni olish
     @GetMapping
     public List<Book> getAllBooks(){
